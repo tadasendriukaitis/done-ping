@@ -1,6 +1,6 @@
 {
   "name": "done-ping",
-  "owner": { "name": "TadukasSigmaTren" },
+  "owner": { "name": "tadasendriukaitis" },
   "description": "Claude Code mod: sound and notification when a chat finishes or waits for you",
   "plugins": [
     {

@@ -16,14 +16,14 @@ Veikia macOS ir Windows (Windows'e garsas groja per PowerShell). Garsai original
 Claude Code (desktop app'o Code tab'e arba terminale) parašyk:
 
 ```
-/plugin marketplace add TadukasSigmaTren/done-ping
+/plugin marketplace add tadasendriukaitis/done-ping
 /plugin install done-ping@done-ping
 ```
 
 Arba terminale:
 
 ```
-claude plugin marketplace add TadukasSigmaTren/done-ping
+claude plugin marketplace add tadasendriukaitis/done-ping
 claude plugin install done-ping@done-ping --scope user
 ```
 
@@ -35,4 +35,4 @@ Tada perkrauk chatą arba pradėk naują. Modas veiks visuose chatuose.
 
 ---
 
-**EN:** A Claude Code mod that plays a chime and shows a system notification when Claude finishes a longer task (30 s+) or asks you a question. Works on macOS and Windows. Install with `claude plugin marketplace add TadukasSigmaTren/done-ping` then `claude plugin install done-ping@done-ping --scope user`.
+**EN:** A Claude Code mod that plays a chime and shows a system notification when Claude finishes a longer task (30 s+) or asks you a question. Works on macOS and Windows. Install with `claude plugin marketplace add tadasendriukaitis/done-ping` then `claude plugin install done-ping@done-ping --scope user`.
